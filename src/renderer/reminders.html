@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Pengingat — Kucing Desktop</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; margin: 0; padding: 18px 22px 22px; background: #fffbf3; color: #3b2418; font-size: 13px; }
+    h1 { font-size: 17px; margin: 0 0 4px; }
+    h2 { font-size: 14px; margin: 18px 0 8px; }
+    p { margin: 4px 0; line-height: 1.4; }
+    .muted { opacity: 0.75; font-size: 12px; }
+    .card { background: #fff; border: 1.5px solid #e3d3bc; border-radius: 9px; padding: 10px 12px; margin-bottom: 8px; }
+    .line { display: flex; align-items: center; gap: 8px; }
+    input[type=number], input[type=time], input[type=text] { font: inherit; padding: 6px 7px; border: 1.5px solid #3b2418; border-radius: 6px; background: #fff; }
+    input[type=number] { width: 64px; }
+    input[type=text] { flex: 1; min-width: 0; }
+    .days { display: flex; gap: 4px; margin-top: 7px; }
+    .days label { display: flex; align-items: center; gap: 2px; font-size: 12px; padding: 2px 5px; border: 1px solid #e3d3bc; border-radius: 5px; cursor: pointer; }
+    button { padding: 7px 12px; font: inherit; font-weight: 600; border: 1.5px solid #3b2418; border-radius: 7px; background: #fde8c8; color: #3b2418; cursor: pointer; }
+    button.primary { background: #f2a24e; color: #fff; }
+    button.del { padding: 4px 9px; }
+    .row { display: flex; gap: 8px; margin-top: 14px; }
+    .row button { flex: 1; }
+    #status { margin-top: 10px; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <h1>⏰ Pengingat</h1>
+  <p class="muted">Oyen akan bicara di layar (dan memunculkan notifikasi Windows bila diaktifkan) saat waktunya tiba.</p>
+
+  <h2>Kebiasaan sehat</h2>
+  <div class="card line">
+    <input type="checkbox" id="break-on" />
+    <label for="break-on">🧘 Ingatkan istirahat setelah</label>
+    <input type="number" id="break-min" min="5" max="600" /> <span>menit memakai komputer</span>
+  </div>
+  <p class="muted" style="margin:-2px 0 8px">Kalau komputer tidak dipakai 5 menit, hitungan istirahat mulai dari awal.</p>
+  <div class="card line">
+    <input type="checkbox" id="water-on" />
+    <label for="water-on">💧 Ingatkan minum setiap</label>
+    <input type="number" id="water-min" min="5" max="600" /> <span>menit</span>
+  </div>
+  <div class="card line">
+    <input type="checkbox" id="notify" />
+    <label for="notify">🔔 Tampilkan juga notifikasi Windows</label>
+  </div>
+
+  <h2>Jadwal saya</h2>
+  <div id="custom"></div>
+  <button id="add">+ Tambah jadwal</button>
+
+  <div class="row">
+    <button id="test">Coba pengingat</button>
+    <button id="save" class="primary">Simpan</button>
+  </div>
+  <div id="status"></div>
+  <script src="reminders.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+}
+
+#cat, #ball, #bowl {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  will-change: transform;
+  pointer-events: none;
+}
+body.over-cat { cursor: grab; }
+body.dragging { cursor: grabbing; }
+
+#ball { background-image: url("../../assets/sprites/ball.png"); }
+/* roda hamster: berputar searah lari hamster */
+#wheel {
+  position: absolute;
+  background: url("../../assets/sprites/roda.png") center / contain no-repeat;
+  image-rendering: pixelated;
+  pointer-events: none;
+  animation: wheel-spin 0.9s linear infinite;
+}
+#wheel.ccw { animation-direction: reverse; }
+@keyframes wheel-spin { to { transform: rotate(360deg); } }
+#bowl { background-image: url("../../assets/sprites/bowl_full.png"); }
+#bowl.empty { background-image: url("../../assets/sprites/bowl_empty.png"); }
+
+.hidden { display: none !important; }
+
+/* Balon bicara */
+#bubble {
+  position: absolute;
+  top: 0;
+  left: -9999px; /* di luar layar sampai posisinya dihitung */
+  transform-origin: 50% 100%;
+  max-width: 220px;
+  padding: 7px 11px;
+  background: #fffdf7;
+  color: #3b2418;
+  border: 2px solid #3b2418;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.3;
+  box-shadow: 0 3px 0 rgba(59, 36, 24, 0.25);
+  pointer-events: none;
+  white-space: normal;
+  animation: pop 0.18s ease-out;
+}
+#bubble::after {
+  content: "";
+  position: absolute;
+  left: var(--tail-x, 50%);
+  bottom: -8px;
+  width: 10px;
+  height: 10px;
+  background: #fffdf7;
+  border-right: 2px solid #3b2418;
+  border-bottom: 2px solid #3b2418;
+  transform: translateX(-50%) rotate(45deg);
+}
+/* balon diposisikan dengan left/top, jadi transform bebas dipakai untuk efek "pop" */
+@keyframes pop {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Panel status */
+#panel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-9999px, -9999px);
+  width: 210px;
+  padding: 10px 12px;
+  background: rgba(255, 251, 243, 0.97);
+  color: #3b2418;
+  border: 2px solid #3b2418;
+  border-radius: 10px;
+  font-size: 12px;
+  box-shadow: 0 4px 0 rgba(59, 36, 24, 0.25);
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 14px;
+}
+#p-level {
+  background: #f2a24e;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0 6px;
+}
+.mood { margin: 2px 0 6px; opacity: 0.85; }
+.row { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+.row label { width: 74px; }
+.bar {
+  flex: 1;
+  height: 9px;
+  background: #eadfcf;
+  border: 1px solid #3b2418;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  width: 50%;
+  background: #6cc070;
+  transition: width 0.4s;
+}
+.bar i.low { background: #e5534b; }
+.bar i.mid { background: #f2b84b; }
+.bar.xp i { background: #8e7cf0; }
+.buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 8px; }
+.buttons button {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font: inherit;
+  font-size: 11px;
+  padding: 4px 0;
+  border: 1.5px solid #3b2418;
+  background: #fde8c8;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #3b2418;
+}
+.buttons button:hover { background: #f8d29f; }
+.hint { margin-top: 6px; font-size: 10px; opacity: 0.6; text-align: center; }
+
+.age { margin-top: 2px; font-size: 11px; }
+.colors { display: flex; align-items: center; gap: 6px; margin-top: 7px; font-size: 11px; }
+.colors button {
+  width: 18px; height: 18px; padding: 0;
+  border: 2px solid #3b2418; border-radius: 50%; cursor: pointer;
+}
+.colors button.active { outline: 2px solid #f2a24e; outline-offset: 1px; }
+
+/* Kotak ngobrol */
+#chat {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  display: flex;
+  gap: 4px;
+  width: 280px;
+  padding: 5px;
+  background: #fffdf7;
+  border: 2px solid #3b2418;
+  border-radius: 10px;
+  box-shadow: 0 3px 0 rgba(59, 36, 24, 0.25);
+}
+#chat input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 13px;
+  padding: 5px 7px;
+  border: 1.5px solid #d8c6ad;
+  border-radius: 7px;
+  outline: none;
+  color: #3b2418;
+}
+#chat input:focus { border-color: #f2a24e; }
+#chat button {
+  font: inherit;
+  font-size: 12px;
+  width: 30px;
+  border: 1.5px solid #3b2418;
+  border-radius: 7px;
+  background: #fde8c8;
+  color: #3b2418;
+  cursor: pointer;
+}
+#chat button:hover { background: #f8d29f; }
+#chat.busy input { opacity: 0.6; }

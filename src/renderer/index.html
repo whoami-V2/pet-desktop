@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Kucing Desktop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage">
+    <div id="wheel" class="hidden"></div>
+    <div id="bowl" class="hidden"></div>
+    <div id="ball" class="hidden"></div>
+    <div id="cat"></div>
+    <div id="bubble" class="hidden"><span id="bubble-text"></span></div>
+    <div id="chat" class="hidden">
+      <input id="chat-input" type="text" maxlength="200" placeholder="Ngobrol dengan kucing..." autocomplete="off" spellcheck="false" />
+      <button id="chat-send" title="Kirim (Enter)">➤</button>
+      <button id="chat-close" title="Tutup (Esc)">✕</button>
+    </div>
+    <div id="panel" class="hidden">
+      <div class="panel-head">
+        <span id="p-name">Oyen</span>
+        <span id="p-level">Lv 1</span>
+      </div>
+      <div id="p-age" class="age">Umur: baru lahir</div>
+      <div id="p-mood" class="mood">Mood: biasa</div>
+      <div id="p-coins" class="mood">🪙 0 koin</div>
+      <div class="row"><label>🍖 Kenyang</label><div class="bar"><i id="b-hunger"></i></div></div>
+      <div class="row"><label>⚡ Energi</label><div class="bar"><i id="b-energy"></i></div></div>
+      <div class="row"><label>❤ Senang</label><div class="bar"><i id="b-happy"></i></div></div>
+      <div class="row"><label>🛁 Bersih</label><div class="bar"><i id="b-clean"></i></div></div>
+      <div class="row"><label>💊 Sehat</label><div class="bar"><i id="b-health"></i></div></div>
+      <div class="row"><label>✨ XP</label><div class="bar xp"><i id="b-xp"></i></div></div>
+      <div class="buttons">
+        <button data-cmd="feed">Makan</button>
+        <button data-cmd="ball">Main</button>
+        <button data-cmd="pet">Elus</button>
+        <button data-cmd="toggleSleep" id="btn-sleep">Tidur</button>
+        <button data-cmd="chat">Ngobrol</button>
+        <button data-cmd="bath">Mandi</button>
+        <button data-cmd="shop">Toko</button>
+      </div>
+      <div id="p-colors" class="colors">
+        <span>Warna:</span>
+        <button data-cmd="setColor" data-arg="oranye" title="Oranye" style="background:#f2a24e"></button>
+        <button data-cmd="setColor" data-arg="hitam" title="Hitam" style="background:#3a3a46"></button>
+        <button data-cmd="setColor" data-arg="abu" title="Abu-abu" style="background:#9aa3ad"></button>
+        <button data-cmd="setColor" data-arg="putih" title="Putih" style="background:#f7f4ef"></button>
+      </div>
+      <div class="hint">Klik = elus • Seret = angkat • Klik kanan = menu</div>
+    </div>
+  </div>
+  <script src="stats.js"></script>
+  <script src="dialog.js"></script>
+  <script src="sprite.js"></script>
+  <script src="sound.js"></script>
+  <script src="../shop-items.js"></script>
+  <script src="pet.js"></script>
+</body>
+</html>

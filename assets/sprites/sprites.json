@@ -1,0 +1,1916 @@
+{
+  "generatedBy": "tools/generate-sprites.js",
+  "species": "kucing",
+  "speciesLabel": "Kucing",
+  "frameWidth": 48,
+  "frameHeight": 40,
+  "groundRow": 37,
+  "facing": "right",
+  "colors": {
+    "oranye": {
+      "label": "Oranye",
+      "dir": "oranye",
+      "fur": "#f2a24e"
+    },
+    "hitam": {
+      "label": "Hitam",
+      "dir": "hitam",
+      "fur": "#3a3a46"
+    },
+    "abu": {
+      "label": "Abu-abu",
+      "dir": "abu",
+      "fur": "#9aa3ad"
+    },
+    "putih": {
+      "label": "Putih",
+      "dir": "putih",
+      "fur": "#f7f4ef"
+    }
+  },
+  "defaultColor": "oranye",
+  "animations": {
+    "idle": {
+      "file": "idle.png",
+      "frames": 24,
+      "fps": 6,
+      "loop": true,
+      "desc": "Berdiri santai, ekor bergoyang, sesekali menoleh ke layar & berkedip",
+      "bounds": [
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          7,
+          12,
+          34,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          7,
+          12,
+          34,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          8,
+          12,
+          33,
+          27
+        ],
+        [
+          9,
+          12,
+          32,
+          27
+        ],
+        [
+          9,
+          11,
+          30,
+          28
+        ],
+        [
+          9,
+          11,
+          30,
+          28
+        ],
+        [
+          8,
+          11,
+          31,
+          28
+        ],
+        [
+          7,
+          11,
+          32,
+          28
+        ],
+        [
+          8,
+          11,
+          31,
+          28
+        ],
+        [
+          8,
+          11,
+          31,
+          28
+        ]
+      ]
+    },
+    "walk": {
+      "file": "walk.png",
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "desc": "Berjalan",
+      "bounds": [
+        [
+          8,
+          12,
+          32,
+          27
+        ],
+        [
+          8,
+          11,
+          32,
+          28
+        ],
+        [
+          8,
+          12,
+          32,
+          27
+        ],
+        [
+          8,
+          12,
+          32,
+          27
+        ],
+        [
+          7,
+          11,
+          33,
+          28
+        ],
+        [
+          7,
+          12,
+          33,
+          27
+        ]
+      ]
+    },
+    "run": {
+      "file": "run.png",
+      "frames": 6,
+      "fps": 14,
+      "loop": true,
+      "desc": "Berlari cepat (gallop)",
+      "bounds": [
+        [
+          0,
+          16,
+          42,
+          23
+        ],
+        [
+          0,
+          14,
+          42,
+          24
+        ],
+        [
+          0,
+          14,
+          42,
+          24
+        ],
+        [
+          0,
+          16,
+          42,
+          23
+        ],
+        [
+          0,
+          16,
+          42,
+          23
+        ],
+        [
+          0,
+          16,
+          42,
+          23
+        ]
+      ]
+    },
+    "sit": {
+      "file": "sit.png",
+      "frames": 8,
+      "fps": 5,
+      "loop": true,
+      "desc": "Duduk santai, ekor melingkar bergerak",
+      "bounds": [
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          6,
+          7,
+          28,
+          32
+        ],
+        [
+          6,
+          7,
+          28,
+          32
+        ],
+        [
+          6,
+          7,
+          28,
+          32
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          4,
+          7,
+          30,
+          32
+        ],
+        [
+          3,
+          7,
+          31,
+          32
+        ],
+        [
+          4,
+          7,
+          30,
+          32
+        ]
+      ]
+    },
+    "stand_to_sit": {
+      "file": "stand_to_sit.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "desc": "Transisi berdiri → duduk",
+      "bounds": [
+        [
+          8,
+          11,
+          31,
+          28
+        ],
+        [
+          7,
+          10,
+          30,
+          29
+        ],
+        [
+          6,
+          8,
+          30,
+          31
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ]
+      ]
+    },
+    "sit_to_stand": {
+      "file": "sit_to_stand.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "desc": "Transisi duduk → berdiri",
+      "bounds": [
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          6,
+          8,
+          30,
+          31
+        ],
+        [
+          7,
+          10,
+          30,
+          29
+        ],
+        [
+          8,
+          11,
+          31,
+          28
+        ]
+      ]
+    },
+    "sit_to_lie": {
+      "file": "sit_to_lie.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "desc": "Transisi duduk → rebahan",
+      "bounds": [
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          4,
+          10,
+          31,
+          29
+        ],
+        [
+          3,
+          13,
+          34,
+          26
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ]
+      ]
+    },
+    "lie_to_sit": {
+      "file": "lie_to_sit.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": false,
+      "desc": "Transisi rebahan → duduk",
+      "bounds": [
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          13,
+          34,
+          26
+        ],
+        [
+          4,
+          10,
+          31,
+          29
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ]
+      ]
+    },
+    "lie": {
+      "file": "lie.png",
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "desc": "Rebahan santai, bernapas pelan",
+      "bounds": [
+        [
+          4,
+          16,
+          34,
+          23
+        ],
+        [
+          4,
+          16,
+          34,
+          23
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          2,
+          16,
+          36,
+          23
+        ],
+        [
+          2,
+          16,
+          36,
+          23
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ]
+      ]
+    },
+    "drowsy": {
+      "file": "drowsy.png",
+      "frames": 6,
+      "fps": 3,
+      "loop": true,
+      "desc": "Mengantuk, kepala terangguk-angguk",
+      "bounds": [
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          20,
+          37,
+          19
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          20,
+          37,
+          19
+        ]
+      ]
+    },
+    "sleep": {
+      "file": "sleep.png",
+      "frames": 4,
+      "fps": 2,
+      "loop": true,
+      "desc": "Tidur meringkuk dengan Zzz",
+      "bounds": [
+        [
+          10,
+          20,
+          27,
+          19
+        ],
+        [
+          10,
+          14,
+          31,
+          25
+        ],
+        [
+          10,
+          8,
+          35,
+          31
+        ],
+        [
+          10,
+          2,
+          38,
+          37
+        ]
+      ]
+    },
+    "wake_up": {
+      "file": "wake_up.png",
+      "frames": 6,
+      "fps": 6,
+      "loop": false,
+      "desc": "Bangun tidur (meringkuk → rebahan → duduk)",
+      "bounds": [
+        [
+          10,
+          20,
+          26,
+          19
+        ],
+        [
+          9,
+          18,
+          28,
+          21
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          3,
+          16,
+          35,
+          23
+        ],
+        [
+          4,
+          12,
+          32,
+          27
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ]
+      ]
+    },
+    "yawn": {
+      "file": "yawn.png",
+      "frames": 7,
+      "fps": 6,
+      "loop": false,
+      "desc": "Menguap lebar",
+      "bounds": [
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          9,
+          33,
+          30
+        ],
+        [
+          5,
+          9,
+          33,
+          30
+        ],
+        [
+          5,
+          9,
+          33,
+          30
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ]
+      ]
+    },
+    "stretch": {
+      "file": "stretch.png",
+      "frames": 10,
+      "fps": 6,
+      "loop": false,
+      "desc": "Peregangan (play-bow lalu kaki belakang)",
+      "bounds": [
+        [
+          8,
+          12,
+          32,
+          27
+        ],
+        [
+          8,
+          15,
+          33,
+          24
+        ],
+        [
+          8,
+          13,
+          34,
+          26
+        ],
+        [
+          8,
+          13,
+          34,
+          26
+        ],
+        [
+          8,
+          13,
+          34,
+          26
+        ],
+        [
+          8,
+          13,
+          34,
+          26
+        ],
+        [
+          0,
+          10,
+          39,
+          29
+        ],
+        [
+          0,
+          10,
+          39,
+          29
+        ],
+        [
+          0,
+          10,
+          39,
+          29
+        ],
+        [
+          8,
+          12,
+          32,
+          27
+        ]
+      ]
+    },
+    "groom": {
+      "file": "groom.png",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "desc": "Menjilat kaki depan lalu mengusap wajah",
+      "bounds": [
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          8,
+          29,
+          31
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          8,
+          29,
+          31
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          7,
+          30,
+          32
+        ],
+        [
+          5,
+          7,
+          29,
+          32
+        ],
+        [
+          5,
+          7,
+          30,
+          32
+        ]
+      ]
+    },
+    "eat": {
+      "file": "eat.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Makan dari mangkuk (kepala menunduk)",
+      "bounds": [
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          10,
+          17,
+          33,
+          22
+        ],
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          9,
+          16,
+          34,
+          23
+        ]
+      ]
+    },
+    "lick_bowl": {
+      "file": "lick_bowl.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "desc": "Menjilat sisa makanan",
+      "bounds": [
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          9,
+          16,
+          34,
+          23
+        ]
+      ]
+    },
+    "happy": {
+      "file": "happy.png",
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "desc": "Senang: mata ^^, ekor bergoyang, hati",
+      "bounds": [
+        [
+          6,
+          7,
+          34,
+          32
+        ],
+        [
+          7,
+          6,
+          34,
+          33
+        ],
+        [
+          7,
+          5,
+          33,
+          34
+        ],
+        [
+          6,
+          6,
+          35,
+          33
+        ],
+        [
+          4,
+          6,
+          36,
+          33
+        ],
+        [
+          4,
+          5,
+          37,
+          34
+        ]
+      ]
+    },
+    "purr": {
+      "file": "purr.png",
+      "frames": 6,
+      "fps": 5,
+      "loop": true,
+      "desc": "Mendengkur puas sambil rebahan, hati melayang",
+      "bounds": [
+        [
+          3,
+          16,
+          37,
+          23
+        ],
+        [
+          4,
+          16,
+          36,
+          23
+        ],
+        [
+          4,
+          15,
+          36,
+          24
+        ],
+        [
+          3,
+          13,
+          37,
+          26
+        ],
+        [
+          2,
+          11,
+          38,
+          28
+        ],
+        [
+          2,
+          9,
+          38,
+          30
+        ]
+      ]
+    },
+    "pet": {
+      "file": "pet.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Dielus: mata terpejam nikmat, telinga turun",
+      "bounds": [
+        [
+          5,
+          8,
+          33,
+          31
+        ],
+        [
+          5,
+          7,
+          34,
+          32
+        ],
+        [
+          5,
+          8,
+          33,
+          31
+        ],
+        [
+          5,
+          7,
+          34,
+          32
+        ]
+      ]
+    },
+    "sad": {
+      "file": "sad.png",
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "desc": "Sedih: kepala tertunduk, telinga turun, air mata",
+      "bounds": [
+        [
+          2,
+          12,
+          34,
+          27
+        ],
+        [
+          2,
+          12,
+          34,
+          27
+        ],
+        [
+          2,
+          12,
+          34,
+          27
+        ],
+        [
+          2,
+          12,
+          34,
+          27
+        ],
+        [
+          2,
+          12,
+          34,
+          27
+        ],
+        [
+          2,
+          12,
+          34,
+          27
+        ]
+      ]
+    },
+    "hungry": {
+      "file": "hungry.png",
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "desc": "Lapar: mengeong minta makan, bayangan ikan",
+      "bounds": [
+        [
+          5,
+          2,
+          37,
+          37
+        ],
+        [
+          5,
+          3,
+          37,
+          36
+        ],
+        [
+          5,
+          2,
+          37,
+          37
+        ],
+        [
+          5,
+          3,
+          37,
+          36
+        ],
+        [
+          5,
+          2,
+          37,
+          37
+        ],
+        [
+          5,
+          3,
+          37,
+          36
+        ]
+      ]
+    },
+    "angry": {
+      "file": "angry.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "desc": "Marah: punggung melengkung, ekor mengembang, mendesis",
+      "bounds": [
+        [
+          9,
+          10,
+          35,
+          29
+        ],
+        [
+          10,
+          10,
+          35,
+          29
+        ],
+        [
+          9,
+          10,
+          35,
+          29
+        ],
+        [
+          10,
+          10,
+          35,
+          29
+        ]
+      ]
+    },
+    "grumpy": {
+      "file": "grumpy.png",
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "desc": "Ngambek: duduk cemberut, mata setengah",
+      "bounds": [
+        [
+          2,
+          8,
+          36,
+          31
+        ],
+        [
+          5,
+          9,
+          33,
+          30
+        ],
+        [
+          2,
+          8,
+          36,
+          31
+        ],
+        [
+          5,
+          9,
+          33,
+          30
+        ]
+      ]
+    },
+    "curious": {
+      "file": "curious.png",
+      "frames": 8,
+      "fps": 6,
+      "loop": true,
+      "desc": "Penasaran: telinga tegak, kepala miring, tanda tanya",
+      "bounds": [
+        [
+          5,
+          2,
+          34,
+          37
+        ],
+        [
+          7,
+          3,
+          32,
+          36
+        ],
+        [
+          5,
+          2,
+          34,
+          37
+        ],
+        [
+          3,
+          3,
+          36,
+          36
+        ],
+        [
+          5,
+          2,
+          34,
+          37
+        ],
+        [
+          7,
+          3,
+          32,
+          36
+        ],
+        [
+          5,
+          2,
+          34,
+          37
+        ],
+        [
+          3,
+          3,
+          36,
+          36
+        ]
+      ]
+    },
+    "surprised": {
+      "file": "surprised.png",
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "desc": "Kaget: melompat kecil, tanda seru",
+      "bounds": [
+        [
+          8,
+          11,
+          31,
+          28
+        ],
+        [
+          9,
+          5,
+          32,
+          29
+        ],
+        [
+          9,
+          4,
+          32,
+          30
+        ],
+        [
+          8,
+          5,
+          33,
+          32
+        ],
+        [
+          2,
+          16,
+          38,
+          23
+        ],
+        [
+          8,
+          11,
+          31,
+          28
+        ]
+      ]
+    },
+    "jump": {
+      "file": "jump.png",
+      "frames": 8,
+      "fps": 12,
+      "loop": false,
+      "desc": "Melompat: ancang-ancang, melayang, mendarat",
+      "bounds": [
+        [
+          2,
+          17,
+          39,
+          22
+        ],
+        [
+          2,
+          18,
+          39,
+          21
+        ],
+        [
+          2,
+          2,
+          39,
+          30
+        ],
+        [
+          5,
+          3,
+          37,
+          24
+        ],
+        [
+          5,
+          3,
+          37,
+          24
+        ],
+        [
+          11,
+          9,
+          32,
+          26
+        ],
+        [
+          5,
+          17,
+          39,
+          22
+        ],
+        [
+          11,
+          12,
+          32,
+          27
+        ]
+      ]
+    },
+    "fall": {
+      "file": "fall.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "desc": "Jatuh: kaki terbuka panik",
+      "bounds": [
+        [
+          6,
+          5,
+          34,
+          31
+        ],
+        [
+          9,
+          6,
+          31,
+          30
+        ],
+        [
+          6,
+          5,
+          34,
+          31
+        ],
+        [
+          9,
+          6,
+          31,
+          30
+        ]
+      ]
+    },
+    "land": {
+      "file": "land.png",
+      "frames": 3,
+      "fps": 10,
+      "loop": false,
+      "desc": "Mendarat: tertekan lalu pulih",
+      "bounds": [
+        [
+          2,
+          20,
+          39,
+          19
+        ],
+        [
+          2,
+          17,
+          39,
+          22
+        ],
+        [
+          8,
+          12,
+          32,
+          27
+        ]
+      ]
+    },
+    "dangle": {
+      "file": "dangle.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Diangkat kursor: badan & kaki menggantung, bergoyang",
+      "bounds": [
+        [
+          16,
+          1,
+          14,
+          39
+        ],
+        [
+          16,
+          1,
+          14,
+          39
+        ],
+        [
+          16,
+          1,
+          14,
+          39
+        ],
+        [
+          16,
+          1,
+          14,
+          39
+        ]
+      ]
+    },
+    "dangle_struggle": {
+      "file": "dangle_struggle.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "desc": "Meronta saat diangkat terlalu lama",
+      "bounds": [
+        [
+          12,
+          1,
+          23,
+          39
+        ],
+        [
+          12,
+          1,
+          23,
+          39
+        ],
+        [
+          12,
+          1,
+          23,
+          39
+        ],
+        [
+          12,
+          1,
+          23,
+          39
+        ]
+      ]
+    },
+    "crouch": {
+      "file": "crouch.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "desc": "Mengendap: pantat bergoyang siap menerkam",
+      "bounds": [
+        [
+          2,
+          20,
+          39,
+          19
+        ],
+        [
+          5,
+          20,
+          36,
+          19
+        ],
+        [
+          2,
+          20,
+          39,
+          19
+        ],
+        [
+          1,
+          20,
+          40,
+          19
+        ]
+      ]
+    },
+    "pounce": {
+      "file": "pounce.png",
+      "frames": 5,
+      "fps": 12,
+      "loop": false,
+      "desc": "Menerkam ke depan",
+      "bounds": [
+        [
+          2,
+          20,
+          39,
+          19
+        ],
+        [
+          4,
+          8,
+          39,
+          27
+        ],
+        [
+          9,
+          10,
+          37,
+          21
+        ],
+        [
+          8,
+          17,
+          39,
+          22
+        ],
+        [
+          8,
+          17,
+          39,
+          22
+        ]
+      ]
+    },
+    "play_bat": {
+      "file": "play_bat.png",
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "desc": "Bermain: memukul-mukul dengan kaki depan",
+      "bounds": [
+        [
+          5,
+          8,
+          31,
+          31
+        ],
+        [
+          7,
+          8,
+          29,
+          31
+        ],
+        [
+          7,
+          8,
+          29,
+          31
+        ],
+        [
+          5,
+          8,
+          31,
+          31
+        ],
+        [
+          3,
+          8,
+          33,
+          31
+        ],
+        [
+          3,
+          8,
+          33,
+          31
+        ]
+      ]
+    },
+    "roll": {
+      "file": "roll.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Berguling manja memperlihatkan perut",
+      "bounds": [
+        [
+          3,
+          20,
+          37,
+          20
+        ],
+        [
+          3,
+          20,
+          39,
+          18
+        ],
+        [
+          3,
+          20,
+          37,
+          20
+        ],
+        [
+          3,
+          20,
+          39,
+          18
+        ]
+      ]
+    },
+    "talk": {
+      "file": "talk.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Mengeong / berbicara (dipakai bersama speech bubble)",
+      "bounds": [
+        [
+          5,
+          5,
+          34,
+          34
+        ],
+        [
+          5,
+          6,
+          34,
+          33
+        ],
+        [
+          5,
+          5,
+          34,
+          34
+        ],
+        [
+          5,
+          6,
+          34,
+          33
+        ]
+      ]
+    },
+    "level_up": {
+      "file": "level_up.png",
+      "frames": 8,
+      "fps": 8,
+      "loop": false,
+      "desc": "Naik level: melompat girang dengan kilauan",
+      "bounds": [
+        [
+          5,
+          3,
+          37,
+          36
+        ],
+        [
+          5,
+          3,
+          36,
+          34
+        ],
+        [
+          5,
+          3,
+          35,
+          32
+        ],
+        [
+          5,
+          2,
+          37,
+          32
+        ],
+        [
+          5,
+          3,
+          36,
+          32
+        ],
+        [
+          5,
+          3,
+          35,
+          34
+        ],
+        [
+          5,
+          3,
+          37,
+          36
+        ],
+        [
+          5,
+          3,
+          36,
+          36
+        ]
+      ]
+    },
+    "dizzy": {
+      "file": "dizzy.png",
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "desc": "Pusing setelah digoyang-goyang",
+      "bounds": [
+        [
+          5,
+          7,
+          31,
+          32
+        ],
+        [
+          5,
+          5,
+          32,
+          34
+        ],
+        [
+          5,
+          7,
+          31,
+          32
+        ],
+        [
+          5,
+          6,
+          30,
+          33
+        ]
+      ]
+    },
+    "scratch": {
+      "file": "scratch.png",
+      "frames": 4,
+      "fps": 10,
+      "loop": true,
+      "desc": "Menggaruk/mengasah kuku",
+      "bounds": [
+        [
+          9,
+          7,
+          31,
+          32
+        ],
+        [
+          9,
+          7,
+          31,
+          32
+        ],
+        [
+          9,
+          7,
+          31,
+          32
+        ],
+        [
+          9,
+          7,
+          31,
+          32
+        ]
+      ]
+    },
+    "sniff": {
+      "file": "sniff.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "desc": "Mengendus tanah dengan penasaran",
+      "bounds": [
+        [
+          9,
+          16,
+          34,
+          23
+        ],
+        [
+          9,
+          16,
+          37,
+          23
+        ],
+        [
+          9,
+          16,
+          35,
+          23
+        ],
+        [
+          8,
+          16,
+          35,
+          23
+        ]
+      ]
+    },
+    "climb": {
+      "file": "climb.png",
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "desc": "Memanjat dinding/tepi layar",
+      "bounds": [
+        [
+          23,
+          2,
+          15,
+          38
+        ],
+        [
+          21,
+          1,
+          17,
+          39
+        ],
+        [
+          23,
+          2,
+          15,
+          38
+        ],
+        [
+          21,
+          2,
+          17,
+          38
+        ]
+      ]
+    },
+    "wall_idle": {
+      "file": "wall_idle.png",
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "desc": "Menempel di dinding, melihat-lihat",
+      "bounds": [
+        [
+          23,
+          1,
+          15,
+          39
+        ],
+        [
+          20,
+          1,
+          18,
+          39
+        ],
+        [
+          20,
+          1,
+          18,
+          39
+        ],
+        [
+          22,
+          1,
+          16,
+          39
+        ],
+        [
+          23,
+          1,
+          15,
+          39
+        ],
+        [
+          23,
+          1,
+          15,
+          39
+        ]
+      ]
+    },
+    "leap": {
+      "file": "leap.png",
+      "frames": 2,
+      "fps": 10,
+      "loop": true,
+      "desc": "Melayang saat melompat ke atas jendela / turun",
+      "bounds": [
+        [
+          0,
+          14,
+          42,
+          21
+        ],
+        [
+          0,
+          14,
+          42,
+          20
+        ]
+      ]
+    }
+  },
+  "accessories": {
+    "topi": {
+      "label": "Topi",
+      "slot": "kepala",
+      "dir": "aksesoris/topi"
+    },
+    "pita": {
+      "label": "Pita",
+      "slot": "kepala",
+      "dir": "aksesoris/pita"
+    },
+    "kalung": {
+      "label": "Kalung lonceng",
+      "slot": "leher",
+      "dir": "aksesoris/kalung"
+    },
+    "kacamata": {
+      "label": "Kacamata hitam",
+      "slot": "wajah",
+      "dir": "aksesoris/kacamata"
+    },
+    "kotor": {
+      "label": "Kotor",
+      "slot": "kondisi",
+      "dir": "aksesoris/kotor"
+    },
+    "sakit": {
+      "label": "Sakit",
+      "slot": "kondisi",
+      "dir": "aksesoris/sakit"
+    },
+    "busa": {
+      "label": "Busa mandi",
+      "slot": "kondisi",
+      "dir": "aksesoris/busa"
+    }
+  }
+}

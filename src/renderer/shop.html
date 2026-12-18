@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Toko — Kucing Desktop</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; margin: 0; background: #fffbf3; color: #3b2418; font-size: 13px; }
+    header { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; background: #fde8c8; border-bottom: 2px solid #3b2418; }
+    h1 { font-size: 17px; margin: 0; }
+    #coins { font-weight: 700; font-size: 16px; background: #fff; border: 1.5px solid #3b2418; border-radius: 20px; padding: 3px 12px; }
+    main { padding: 6px 20px 20px; }
+    h2 { font-size: 14px; margin: 16px 0 8px; }
+    .hint { opacity: 0.75; font-size: 12px; margin: -4px 0 8px; }
+    .item { display: flex; align-items: center; gap: 12px; padding: 9px 11px; margin-bottom: 7px; background: #fff; border: 1.5px solid #e3d3bc; border-radius: 9px; }
+    .item.owned { border-color: #9bcf9b; }
+    .icon { font-size: 26px; width: 34px; text-align: center; }
+    .info { flex: 1; }
+    .name { font-weight: 700; }
+    .desc { opacity: 0.8; font-size: 12px; margin-top: 2px; }
+    .price { font-weight: 700; white-space: nowrap; }
+    button { min-width: 92px; padding: 7px 10px; font: inherit; font-weight: 600; border: 1.5px solid #3b2418; border-radius: 7px; background: #f2a24e; color: #fff; cursor: pointer; }
+    button.sec { background: #fde8c8; color: #3b2418; }
+    button.on { background: #6bbf6b; }
+    button:disabled { opacity: 0.45; cursor: default; }
+    footer { padding: 0 20px 16px; opacity: 0.75; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header><h1>🛒 Toko Oyen</h1><div id="coins">🪙 0</div></header>
+  <div id="cond" style="padding:8px 20px 0;opacity:.8;font-size:12px"></div>
+  <main>
+    <h2>🍖 Makanan</h2>
+    <div class="hint">Dibeli lalu langsung disajikan di mangkuk.</div>
+    <div id="list-makanan"></div>
+    <h2>💊 Perawatan</h2>
+    <div class="hint">Dibeli lalu langsung dipakai. Mandi biasa (gratis) dan dokter hewan ada di menu klik kanan kucing.</div>
+    <div id="list-perawatan"></div>
+    <h2>🧸 Mainan</h2>
+    <div class="hint">Dipakai saat bermain bola (klik kanan kucing → Main bola).</div>
+    <div id="list-mainan"></div>
+    <h2>🎀 Aksesoris</h2>
+    <div class="hint">Dipakai di semua warna dan semua gerakan. Satu aksesoris per bagian (kepala, leher, wajah).</div>
+    <div id="list-aksesoris"></div>
+  </main>
+  <footer>Cara dapat koin: setiap XP = 1 koin (elus, beri makan, main, ngobrol), naik level +15, hadiah harian +10.</footer>
+  <script src="../shop-items.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "name": "desktop-pet-kucing",
+  "productName": "Kucing Desktop",
+  "version": "1.0.0",
+  "description": "Desktop pet kucing, anjing, dan hamster pixel-art untuk Windows (Electron)",
+  "main": "src/main.js",
+  "author": "whoamiv",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "sprites": "node tools/generate-sprites.js",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/settings-preload.js && node --check src/ai.js && node --check src/reminders.js && node --check src/shop-items.js && node --check src/shop-preload.js && node --check src/reminders-preload.js && node --check src/renderer/shop.js && node --check src/renderer/reminders.js && node --check src/renderer/cats.js && node --check src/cats-preload.js && node --check src/desktop-windows.js && node --check src/renderer/sprite.js && node --check src/renderer/dialog.js && node --check src/renderer/sound.js && node --check src/renderer/pet.js && node --check src/renderer/settings.js && node tools/selftest.js",
+    "dist": "electron-builder --win",
+    "installer": "node tools/build-installer.js"
+  },
+  "devDependencies": {
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "id.desktoppet.kucing",
+    "productName": "Kucing Desktop",
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "!assets/sprites/**/_preview.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Kucing Desktop",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "artifactName": "Kucing-Desktop-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Kucing-Desktop-Portable-${version}.${ext}"
+    },
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    }
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "electron-updater": "^6.8.11"
+  },
+  "updateUrl": "https://github.com/whoami-V2/pet-desktop/releases/latest/download"
+}

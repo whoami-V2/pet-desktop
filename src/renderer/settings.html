@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Pengaturan ngobrol — Kucing Desktop</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; margin: 0; padding: 20px 22px; background: #fffbf3; color: #3b2418; font-size: 13px; }
+    h1 { font-size: 17px; margin: 0 0 4px; }
+    p { margin: 6px 0; line-height: 1.45; }
+    label { display: block; font-weight: 600; margin: 14px 0 5px; }
+    input, select { width: 100%; box-sizing: border-box; padding: 8px 9px; font: inherit; border: 1.5px solid #3b2418; border-radius: 7px; background: #fff; }
+    .row { display: flex; gap: 8px; margin-top: 18px; }
+    button { flex: 1; padding: 9px; font: inherit; font-weight: 600; border: 1.5px solid #3b2418; border-radius: 7px; background: #fde8c8; color: #3b2418; cursor: pointer; }
+    button.primary { background: #f2a24e; color: #fff; }
+    button:disabled { opacity: 0.6; cursor: default; }
+    .muted { opacity: 0.75; font-size: 12px; }
+    a { color: #c2621a; cursor: pointer; text-decoration: underline; }
+    #status { margin-top: 14px; padding: 9px 10px; border-radius: 7px; background: #f3ead9; min-height: 18px; white-space: pre-wrap; }
+    #status.ok { background: #dff3df; }
+    #status.err { background: #fbe0dd; }
+  </style>
+</head>
+<body>
+  <h1>💬 Ngobrol dengan kucing</h1>
+  <p>Kucing memakai <b>Claude API</b> dari Anthropic untuk membalas obrolanmu sesuai mood, umur, dan kondisinya.
+     Kamu butuh API key sendiri (berbayar per pemakaian, sangat kecil untuk obrolan singkat).</p>
+  <p class="muted">Buat API key di <a id="link-console">platform.claude.com → API Keys</a>. Key disimpan terenkripsi di komputer ini saja.</p>
+
+  <label for="key">API key Anthropic</label>
+  <input id="key" type="password" placeholder="sk-ant-..." autocomplete="off" spellcheck="false" />
+
+  <label for="model">Model</label>
+  <select id="model"></select>
+  <p class="muted">Opus paling pintar; Haiku paling cepat dan paling hemat biaya untuk obrolan kucing.</p>
+
+  <div class="row">
+    <button id="btn-test">Tes koneksi</button>
+    <button id="btn-save" class="primary">Simpan</button>
+  </div>
+  <div class="row"><button id="btn-clear">Hapus API key</button></div>
+  <div id="status"></div>
+  <script src="settings.js"></script>
+</body>
+</html>
